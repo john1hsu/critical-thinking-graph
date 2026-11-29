@@ -26794,6 +26794,81 @@
    ]
   },
   {
+   "@id": "ct:quantifier-scope",
+   "@type": "cto:Concept",
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/quantifier-scope.md",
+   "cto:formalizedBy": {
+    "@id": "ct:predicate-logic"
+   },
+   "cto:introducedIn": {
+    "@id": "ct:begriffsschrift"
+   },
+   "cto:level": "intermediate",
+   "cto:requires": {
+    "@id": "ct:predicate-logic"
+   },
+   "cto:studiedIn": {
+    "@id": "ct:linguistics"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4"
+    }
+   ],
+   "rdfs:label": "Quantifier scope",
+   "skos:altLabel": [
+    "quantifier scope ambiguity",
+    "relative scope of quantifiers",
+    "scope of a quantifier"
+   ],
+   "skos:broader": {
+    "@id": "ct:predicate-logic"
+   },
+   "skos:definition": "The stretch of a sentence or formula that a quantifier such as \"every\" or \"some\" governs and in which it binds its variable; when two quantifiers (or a quantifier and a negation) interact, which one takes wider scope fixes what the sentence says, so a sentence whose wording allows either order is ambiguous.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Quantifier scope",
+   "skos:related": [
+    {
+     "@id": "ct:ambiguity"
+    },
+    {
+     "@id": "ct:amphiboly"
+    },
+    {
+     "@id": "ct:de-re-de-dicto-distinction"
+    },
+    {
+     "@id": "ct:exists-forall-to-forall-exists-inference"
+    },
+    {
+     "@id": "ct:modal-scope-fallacy"
+    },
+    {
+     "@id": "ct:quantifier-shift-fallacy"
+    },
+    {
+     "@id": "ct:truth-tree"
+    }
+   ]
+  },
+  {
    "@id": "ct:quantifier-shift-fallacy",
    "@type": "cto:FormalFallacy",
    "cto:domain": "formal-fallacies",
@@ -62598,6 +62673,62 @@
    "dcterms:title": "Ancient Skepticism",
    "schema:url": {
     "@id": "https://plato.stanford.edu/ENTRIES/skepticism-ancient/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Gabriel Uzquiano, substantive revision 2022)",
+   "dcterms:title": "Quantifiers and Quantification",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/quantification/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Roy T. Cook, 2023)",
+   "dcterms:title": "Frege's Logic",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/ENTRIES/frege-logic/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Katalin É. Kiss and Jürgen Pafel, in The Wiley Blackwell Companion to Syntax, 2nd ed. (eds. M. Everaert and H. van Riemsdijk), Wiley, 2017; author copy, University of Stuttgart",
+   "dcterms:title": "Quantifier Scope Ambiguities",
+   "schema:url": {
+    "@id": "https://www.ling.uni-stuttgart.de/institut/ilg/team/Dateien/KissPafel-2017-Quantifier-scope-ambiguities.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "A Modern Formal Logic Primer (Paul Teller), Vol. II, Humanities LibreTexts",
+   "dcterms:title": "3.3.2: Quantifier Scope, Bound Variables, and Free Variables",
+   "schema:url": {
+    "@id": "https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/A_Modern_Formal_Logic_Primer_(Teller)/03%3A_Volume_II-_Predicate_Logic/3.03%3A_More_about_Quantifiers/3.3.02%3A_Quantifier_Scope_Bound_Variables_and_Free_Variables"
    }
   },
   {

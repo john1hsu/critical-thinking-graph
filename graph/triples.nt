@@ -12168,6 +12168,35 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/pyrrho> <https://github.com/john1hsu/critical-thinking-graph/ontology#influencedBy> <https://github.com/john1hsu/critical-thinking-graph/id/democritus> .
 <https://github.com/john1hsu/critical-thinking-graph/id/pyrrho> <https://github.com/john1hsu/critical-thinking-graph/ontology#introduced> <https://github.com/john1hsu/critical-thinking-graph/id/philosophical-skepticism> .
 <https://github.com/john1hsu/critical-thinking-graph/id/pyrrho> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://purl.org/dc/terms/created> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Concept> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2000/01/rdf-schema#label> "Quantifier scope" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#altLabel> "quantifier scope ambiguity" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#altLabel> "relative scope of quantifiers" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#altLabel> "scope of a quantifier" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/predicate-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#definition> "The stretch of a sentence or formula that a quantifier such as \"every\" or \"some\" governs and in which it binds its variable; when two quantifiers (or a quantifier and a negation) interact, which one takes wider scope fixes what the sentence says, so a sentence whose wording allows either order is ambiguous." .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#prefLabel> "Quantifier scope" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/ambiguity> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/amphiboly> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/de-re-de-dicto-distinction> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/exists-forall-to-forall-exists-inference> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/modal-scope-fallacy> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-shift-fallacy> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/truth-tree> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "formal-logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "normative" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/formal-logic/quantifier-scope.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#formalizedBy> <https://github.com/john1hsu/critical-thinking-graph/id/predicate-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedIn> <https://github.com/john1hsu/critical-thinking-graph/id/begriffsschrift> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/predicate-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/quantifier-scope> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/linguistics> .
 <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-shift-fallacy/cq/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#CriticalQuestion> .
 <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-shift-fallacy/cq/1> <http://www.w3.org/2000/01/rdf-schema#label> "Does the premise allow a different B for each A, or does it really say one B serves them all?" .
 <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-shift-fallacy/cq/1> <https://github.com/john1hsu/critical-thinking-graph/ontology#questionFor> <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-shift-fallacy> .
@@ -22823,6 +22852,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/pyrrho/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/pyrrho/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/pyrrho/s3> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/skepticism-ancient/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Gabriel Uzquiano, substantive revision 2022)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <http://purl.org/dc/terms/title> "Quantifiers and Quantification" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s1> <https://schema.org/url> <https://plato.stanford.edu/entries/quantification/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Roy T. Cook, 2023)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <http://purl.org/dc/terms/title> "Frege's Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s2> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/frege-logic/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <http://purl.org/dc/terms/publisher> "Katalin É. Kiss and Jürgen Pafel, in The Wiley Blackwell Companion to Syntax, 2nd ed. (eds. M. Everaert and H. van Riemsdijk), Wiley, 2017; author copy, University of Stuttgart" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <http://purl.org/dc/terms/title> "Quantifier Scope Ambiguities" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s3> <https://schema.org/url> <https://www.ling.uni-stuttgart.de/institut/ilg/team/Dateien/KissPafel-2017-Quantifier-scope-ambiguities.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <http://purl.org/dc/terms/publisher> "A Modern Formal Logic Primer (Paul Teller), Vol. II, Humanities LibreTexts" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <http://purl.org/dc/terms/title> "3.3.2: Quantifier Scope, Bound Variables, and Free Variables" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-scope/s4> <https://schema.org/url> <https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/A_Modern_Formal_Logic_Primer_(Teller)/03%3A_Volume_II-_Predicate_Logic/3.03%3A_More_about_Quantifiers/3.3.02%3A_Quantifier_Scope_Bound_Variables_and_Free_Variables> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-shift-fallacy/s1> <http://purl.org/dc/terms/date> "2026-11-10"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-shift-fallacy/s1> <http://purl.org/dc/terms/publisher> "A Modern Formal Logic Primer, Vol. II, ch. 3 (Paul Teller), LibreTexts Humanities" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-shift-fallacy/s1> <http://purl.org/dc/terms/title> "Some Examples of Multiple Quantification" .

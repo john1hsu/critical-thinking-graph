@@ -28739,6 +28739,85 @@
   ]
  },
  {
+  "id": "ct:quantifier-scope",
+  "title": "Quantifier scope",
+  "aliases": [
+   "scope of a quantifier",
+   "relative scope of quantifiers",
+   "quantifier scope ambiguity"
+  ],
+  "type": "Concept",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/quantifier-scope.md",
+  "created": "2026-11-29",
+  "summary": "The stretch of a sentence or formula that a quantifier such as \"every\" or \"some\" governs and in which it binds its variable; when two quantifiers (or a quantifier and a negation) interact, which one takes wider scope fixes what the sentence says, so a sentence whose wording allows either order is ambiguous.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:exists-forall-to-forall-exists-inference"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:quantifier-shift-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:de-re-de-dicto-distinction"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:modal-scope-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:ambiguity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:amphiboly"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:truth-tree"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "cto:formalizedBy",
+    "object": "ct:predicate-logic",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedIn",
+    "object": "ct:begriffsschrift",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:linguistics",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/entries/quantification/",
+   "https://plato.stanford.edu/ENTRIES/frege-logic/",
+   "https://www.ling.uni-stuttgart.de/institut/ilg/team/Dateien/KissPafel-2017-Quantifier-scope-ambiguities.pdf",
+   "https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/A_Modern_Formal_Logic_Primer_(Teller)/03%3A_Volume_II-_Predicate_Logic/3.03%3A_More_about_Quantifiers/3.3.02%3A_Quantifier_Scope_Bound_Variables_and_Free_Variables"
+  ]
+ },
+ {
   "id": "ct:quantifier-shift-fallacy",
   "title": "Quantifier shift fallacy",
   "aliases": [
