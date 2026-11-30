@@ -5776,6 +5776,39 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/explanation> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/critical-thinking-graph/id/explanation> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/argument> .
 <https://github.com/john1hsu/critical-thinking-graph/id/explanation> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/philosophy-of-science> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://purl.org/dc/terms/created> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Technique> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2000/01/rdf-schema#label> "Fact-checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#altLabel> "external fact-checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#altLabel> "fact checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#altLabel> "political fact-checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#altLabel> "post-publication fact-checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/verification> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#definition> "The practice of testing a factual claim that is already circulating against independent evidence and publishing a transparent, sourced verdict on how accurate it is; distinct from the internal, pre-publication verification that editors run on their own copy." .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/evidence-and-information-literacy> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fact-checking" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/conflict-of-interest> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/debunking> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/lateral-reading> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/misinformation-and-disinformation> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/motivated-reasoning> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/primary-and-secondary-sources> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/source-evaluation> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#appliedIn> <https://github.com/john1hsu/critical-thinking-graph/id/journalism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/debunking> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#counteracts> <https://github.com/john1hsu/critical-thinking-graph/id/misinformation-and-disinformation> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#demonstratedBy> <https://github.com/john1hsu/critical-thinking-graph/id/porter-wood-2021-global-fact-checking-experiments> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "evidence-and-information-literacy" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/evidence-and-information-literacy/fact-checking.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/evidence> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/source-credibility> .
+<https://github.com/john1hsu/critical-thinking-graph/id/fact-checking> <https://github.com/john1hsu/critical-thinking-graph/ontology#supportedBy> <https://github.com/john1hsu/critical-thinking-graph/id/walter-2020-fact-checking-meta-analysis> .
 <https://github.com/john1hsu/critical-thinking-graph/id/fallacies-of-relevance/cq/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#CriticalQuestion> .
 <https://github.com/john1hsu/critical-thinking-graph/id/fallacies-of-relevance/cq/1> <http://www.w3.org/2000/01/rdf-schema#label> "If every premise were granted as true, would that make the conclusion any more likely, or only make it feel more welcome?" .
 <https://github.com/john1hsu/critical-thinking-graph/id/fallacies-of-relevance/cq/1> <https://github.com/john1hsu/critical-thinking-graph/ontology#questionFor> <https://github.com/john1hsu/critical-thinking-graph/id/fallacies-of-relevance> .
@@ -18112,6 +18145,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/explanation/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/explanation/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/explanation/s4> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/abduction/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <http://purl.org/dc/terms/publisher> "Oxford Research Encyclopedia of Communication, Oxford University Press (Graves & Amazeen, 2019), Oxford University Research Archive copy" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <http://purl.org/dc/terms/title> "Fact-Checking as Idea and Practice in Journalism" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s1> <https://schema.org/url> <https://ora.ox.ac.uk/objects/uuid:a7450b2f-f5a7-4207-90e2-254ec5de14e2/files/m3da900b71ba84b74d67fbe8c65880f1a> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <http://purl.org/dc/terms/publisher> "Political Communication 37(3), 350–375 (Walter, Cohen, Holbert & Morag, 2020), University of Haifa research record" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <http://purl.org/dc/terms/title> "Fact-Checking: A Meta-Analysis of What Works and for Whom" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s2> <https://schema.org/url> <https://cris.haifa.ac.il/en/publications/fact-checking-a-meta-analysis-of-what-works-and-for-whom/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <http://purl.org/dc/terms/publisher> "Proceedings of the National Academy of Sciences (Porter & Wood, 2021), NASA ADS abstract record" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <http://purl.org/dc/terms/title> "The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s3> <https://schema.org/url> <https://ui.adsabs.harvard.edu/abs/2021PNAS..11804235P> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <http://purl.org/dc/terms/publisher> "International Fact-Checking Network, Poynter Institute" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <http://purl.org/dc/terms/title> "The commitments of the Code of Principles" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/fact-checking/s4> <https://schema.org/url> <https://ifcncodeofprinciples.poynter.org/the-commitments> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/fallacies-of-relevance/s1> <http://purl.org/dc/terms/date> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/fallacies-of-relevance/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Hansen, rev. 2024)" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/fallacies-of-relevance/s1> <http://purl.org/dc/terms/title> "Fallacies" .

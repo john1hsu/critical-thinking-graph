@@ -50,7 +50,7 @@ _Which techniques, principles and dispositions counteract or detect the most fai
 | `ct:delphi-method` | 2 | Groupthink, bandwagon-effect |
 | `ct:dialectical-relevance` | 2 | Ignoratio elenchi, Red herring |
 
-…and 60 more.
+…and 61 more.
 
 ## Heuristic -> bias -> remedy chains
 
@@ -109,7 +109,7 @@ _Which empirical claims in the graph are disputed, and by what?_ — `queries/04
 | `ct:insensitivity-to-sample-size` | contested | `ct:sedlmeier-gigerenzer-1997-sample-size-intuitions-review` |
 | `ct:justified-true-belief` | contested | `ct:gettier-problem` |
 
-…and 108 more.
+…and 109 more.
 
 ## Formal fallacies not linked to the valid form they imitate (gap)
 
@@ -149,15 +149,15 @@ _Which written concepts have no introducedBy / introducedIn edge (who named it, 
 | `ct:existential-import` | cto:Concept |
 | `ct:exists-forall-to-forall-exists-inference` | cto:ReasoningForm |
 | `ct:explanation` | cto:Concept |
+| `ct:fact-checking` | cto:Technique |
 | `ct:fallacies-of-relevance` | cto:InformalFallacy |
 | `ct:fallacy-of-composition` | cto:InformalFallacy |
 | `ct:fallacy-of-four-terms` | cto:FormalFallacy |
 | `ct:forecasting` | cto:Field |
 | `ct:formal-fallacy` | cto:Concept |
 | `ct:formal-modeling` | cto:Method |
-| `ct:grade-approach` | cto:Framework |
 
-…and 57 more.
+…and 58 more.
 
 ## Orphan articles (gap)
 

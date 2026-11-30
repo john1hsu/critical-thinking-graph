@@ -13780,6 +13780,102 @@
   ]
  },
  {
+  "id": "ct:fact-checking",
+  "title": "Fact-checking",
+  "aliases": [
+   "fact checking",
+   "political fact-checking",
+   "external fact-checking",
+   "post-publication fact-checking"
+  ],
+  "type": "Technique",
+  "domain": "evidence-and-information-literacy",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/evidence-and-information-literacy/fact-checking.md",
+  "created": "2026-11-30",
+  "summary": "The practice of testing a factual claim that is already circulating against independent evidence and publishing a transparent, sourced verdict on how accurate it is; distinct from the internal, pre-publication verification that editors run on their own copy.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:verification"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:debunking"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:misinformation-and-disinformation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:lateral-reading"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:source-evaluation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:motivated-reasoning"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:primary-and-secondary-sources"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:conflict-of-interest"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:evidence"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:source-credibility"
+   },
+   {
+    "predicate": "cto:counteracts",
+    "object": "ct:misinformation-and-disinformation",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:supportedBy",
+    "object": "ct:walter-2020-fact-checking-meta-analysis",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:demonstratedBy",
+    "object": "ct:porter-wood-2021-global-fact-checking-experiments",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:appliedIn",
+    "object": "ct:journalism",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:debunking",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://ora.ox.ac.uk/objects/uuid:a7450b2f-f5a7-4207-90e2-254ec5de14e2/files/m3da900b71ba84b74d67fbe8c65880f1a",
+   "https://cris.haifa.ac.il/en/publications/fact-checking-a-meta-analysis-of-what-works-and-for-whom/",
+   "https://ui.adsabs.harvard.edu/abs/2021PNAS..11804235P",
+   "https://ifcncodeofprinciples.poynter.org/the-commitments"
+  ]
+ },
+ {
   "id": "ct:fallacies-of-relevance",
   "title": "Fallacies of relevance",
   "aliases": [
