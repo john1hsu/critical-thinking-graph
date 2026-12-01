@@ -8,7 +8,6 @@ _Which written biases, heuristics or fallacies have nothing in the graph that co
 
 | node | type |
 |---|---|
-| `ct:illicit-subalternation` | cto:FormalFallacy |
 | `ct:illicit-subcontrary` | cto:FormalFallacy |
 | `ct:probabilistic-modus-tollens` | cto:FormalFallacy |
 | `ct:simulation-heuristic` | cto:Heuristic |
@@ -50,7 +49,7 @@ _Which techniques, principles and dispositions counteract or detect the most fai
 | `ct:delphi-method` | 2 | Groupthink, bandwagon-effect |
 | `ct:dialectical-relevance` | 2 | Ignoratio elenchi, Red herring |
 
-…and 61 more.
+…and 62 more.
 
 ## Heuristic -> bias -> remedy chains
 
@@ -157,7 +156,7 @@ _Which written concepts have no introducedBy / introducedIn edge (who named it, 
 | `ct:formal-fallacy` | cto:Concept |
 | `ct:formal-modeling` | cto:Method |
 
-…and 58 more.
+…and 59 more.
 
 ## Orphan articles (gap)
 

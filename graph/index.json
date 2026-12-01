@@ -28835,6 +28835,108 @@
   ]
  },
  {
+  "id": "ct:quantifier-rules",
+  "title": "Quantifier rules",
+  "aliases": [
+   "quantification rules",
+   "rules of quantifier inference",
+   "UI UG EI EG",
+   "instantiation and generalization rules"
+  ],
+  "type": "Technique",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/quantifier-rules.md",
+  "created": "2026-12-01",
+  "summary": "The four proof rules for moving between quantified statements and their instances in predicate logic (universal instantiation, existential generalization, existential instantiation and universal generalization), together with the restrictions on the last two that stop a proof from passing from \"something\" or a single named case to \"everything\".",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "ct:natural-deduction"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:quantifier-scope"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:exists-forall-to-forall-exists-inference"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:illicit-subalternation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:quantifier-shift-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:method-of-counterexample"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:rules-of-immediate-inference"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:truth-tree"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:counteracts",
+    "object": "ct:illicit-subalternation",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:detects",
+    "object": "ct:quantifier-shift-fallacy",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:partOf",
+    "object": "ct:natural-deduction",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:influencedBy",
+    "object": "ct:gerhard-gentzen",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:predicate-logic",
+    "source": "s4",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/entries/natural-deduction/",
+   "https://phil240.tamu.edu/LectureNotes/9.3.pdf",
+   "https://sites.oxy.edu/traiger/logic/primer/chapter11/generalization-rules.html",
+   "https://faculty.washington.edu/smcohen/120/Chapter12.pdf",
+   "https://milnepublishing.geneseo.edu/concise-introduction-to-logic/chapter/13-reasoning-with-quantifiers/",
+   "https://legacy.earlham.edu/~peters/courses/log/ei-ug.htm"
+  ]
+ },
+ {
   "id": "ct:quantifier-scope",
   "title": "Quantifier scope",
   "aliases": [

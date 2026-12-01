@@ -26881,6 +26881,104 @@
    ]
   },
   {
+   "@id": "ct:quantifier-rules",
+   "@type": "cto:Technique",
+   "cto:counteracts": {
+    "@id": "ct:illicit-subalternation"
+   },
+   "cto:detects": {
+    "@id": "ct:quantifier-shift-fallacy"
+   },
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/quantifier-rules.md",
+   "cto:influencedBy": {
+    "@id": "ct:gerhard-gentzen"
+   },
+   "cto:level": "intermediate",
+   "cto:partOf": {
+    "@id": "ct:natural-deduction"
+   },
+   "cto:requires": [
+    {
+     "@id": "ct:predicate-logic"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ],
+   "cto:studiedIn": {
+    "@id": "ct:predicate-logic"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s6"
+    }
+   ],
+   "rdfs:label": "Quantifier rules",
+   "skos:altLabel": [
+    "UI UG EI EG",
+    "instantiation and generalization rules",
+    "quantification rules",
+    "rules of quantifier inference"
+   ],
+   "skos:broader": [
+    {
+     "@id": "ct:natural-deduction"
+    },
+    {
+     "@id": "ct:predicate-logic"
+    }
+   ],
+   "skos:definition": "The four proof rules for moving between quantified statements and their instances in predicate logic (universal instantiation, existential generalization, existential instantiation and universal generalization), together with the restrictions on the last two that stop a proof from passing from \"something\" or a single named case to \"everything\".",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Quantifier rules",
+   "skos:related": [
+    {
+     "@id": "ct:exists-forall-to-forall-exists-inference"
+    },
+    {
+     "@id": "ct:illicit-subalternation"
+    },
+    {
+     "@id": "ct:method-of-counterexample"
+    },
+    {
+     "@id": "ct:quantifier-scope"
+    },
+    {
+     "@id": "ct:quantifier-shift-fallacy"
+    },
+    {
+     "@id": "ct:rules-of-immediate-inference"
+    },
+    {
+     "@id": "ct:truth-tree"
+    }
+   ]
+  },
+  {
    "@id": "ct:quantifier-scope",
    "@type": "cto:Concept",
    "cto:domain": "formal-logic",
@@ -62816,6 +62914,90 @@
    "dcterms:title": "Ancient Skepticism",
    "schema:url": {
     "@id": "https://plato.stanford.edu/ENTRIES/skepticism-ancient/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Hazen, rev. 2026)",
+   "dcterms:title": "Natural Deduction Systems in Logic",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/natural-deduction/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "PHIL 240 Introduction to Logic lecture notes, Texas A&M University",
+   "dcterms:title": "9.3: Constructing Proofs",
+   "schema:url": {
+    "@id": "https://phil240.tamu.edu/LectureNotes/9.3.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Logic primer, chapter 11, Occidental College",
+   "dcterms:title": "Quantifier Generalization Rules",
+   "schema:url": {
+    "@id": "https://sites.oxy.edu/traiger/logic/primer/chapter11/generalization-rules.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "S. Marc Cohen, PHIL 120 course notes, University of Washington",
+   "dcterms:title": "Chapter 12: Methods of Proof for Quantifiers",
+   "schema:url": {
+    "@id": "https://faculty.washington.edu/smcohen/120/Chapter12.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s5",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "A Concise Introduction to Logic, Milne Open Textbooks (SUNY Geneseo)",
+   "dcterms:title": "13. Reasoning with quantifiers",
+   "schema:url": {
+    "@id": "https://milnepublishing.geneseo.edu/concise-introduction-to-logic/chapter/13-reasoning-with-quantifiers/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/quantifier-rules/s6",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Peter Suber, logic course notes, Earlham College",
+   "dcterms:title": "UI, EG, EI, and UG Strengthened Versions",
+   "schema:url": {
+    "@id": "https://legacy.earlham.edu/~peters/courses/log/ei-ug.htm"
    }
   },
   {
