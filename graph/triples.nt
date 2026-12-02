@@ -10041,6 +10041,46 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/myside-bias> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/cognitive-bias> .
 <https://github.com/john1hsu/critical-thinking-graph/id/myside-bias> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/psychology-of-reasoning> .
 <https://github.com/john1hsu/critical-thinking-graph/id/myside-bias> <https://github.com/john1hsu/critical-thinking-graph/ontology#supportedBy> <https://github.com/john1hsu/critical-thinking-graph/id/ditto-2019-partisan-bias-meta-analysis> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://purl.org/dc/terms/created> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Method> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2000/01/rdf-schema#label> "Natural deduction" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#altLabel> "Fitch-style proof" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#altLabel> "Gentzen-style natural deduction" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#altLabel> "ND" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#altLabel> "natural deduction system" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#definition> "A family of proof systems for formal logic in which a conclusion is derived from premises and temporary assumptions, using a pair of introduction and elimination rules for each connective and subproofs whose assumptions are later discharged, rather than from a fixed list of axioms." .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Natural deduction" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/disjunctive-syllogism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/logical-consequence> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/modus-ponens> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/modus-tollens> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/predicate-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/prior-analytics> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/propositional-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/quantifier-rules> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/reductio-ad-absurdum> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/soundness> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/stoic-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/truth-table> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/truth-tree> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/axiomatic-system> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/truth-table> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "formal-logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "normative" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/formal-logic/natural-deduction.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#influencedBy> <https://github.com/john1hsu/critical-thinking-graph/id/jan-lukasiewicz> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/gerhard-gentzen> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/stanislaw-jaskowski> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/propositional-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/validity> .
+<https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/formal-logic> .
 <https://github.com/john1hsu/critical-thinking-graph/id/natural-frequencies> <http://purl.org/dc/terms/created> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/natural-frequencies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Technique> .
 <https://github.com/john1hsu/critical-thinking-graph/id/natural-frequencies> <http://www.w3.org/2000/01/rdf-schema#label> "Natural frequency format" .
@@ -21115,6 +21155,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/myside-bias/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/myside-bias/s5> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "primary" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/myside-bias/s5> <https://schema.org/url> <https://mitpressbookstore.mit.edu/book/9780262045759> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Hazen, rev. 2026)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <http://purl.org/dc/terms/title> "Natural Deduction Systems in Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1> <https://schema.org/url> <https://plato.stanford.edu/entries/natural-deduction/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <http://purl.org/dc/terms/publisher> "Internet Encyclopedia of Philosophy (Andrzej Indrzejczak, University of Łódź)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <http://purl.org/dc/terms/title> "Natural Deduction" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2> <https://schema.org/url> <https://iep.utm.edu/natural-deduction/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <http://purl.org/dc/terms/publisher> "P. D. Magnus, T. Button, J. R. Loftis, R. Trueman, A. Thomas-Bolduc and R. Zach, Open Logic Project (CC BY 4.0)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <http://purl.org/dc/terms/title> "forall x: Calgary. An Introduction to Formal Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3> <https://schema.org/url> <https://forallx.openlogicproject.org/forallxyyc.html> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <http://purl.org/dc/terms/publisher> "Francis Jeffry Pelletier, hosted by the Department of Logic and Cognitive Science, Adam Mickiewicz University" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <http://purl.org/dc/terms/title> "A History of Natural Deduction and Elementary Logic Textbooks" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4> <https://schema.org/url> <https://logic.amu.edu.pl/images/f/fb/Pelletierhistory.pdf> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-frequencies/s1> <http://purl.org/dc/terms/date> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-frequencies/s1> <http://purl.org/dc/terms/publisher> "Psychological Review 102(4), 684-704 (Gigerenzer & Hoffrage, 1995), UC San Diego course copy" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/natural-frequencies/s1> <http://purl.org/dc/terms/title> "How to improve Bayesian reasoning without instruction: Frequency formats" .

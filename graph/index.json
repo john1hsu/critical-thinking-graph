@@ -23259,6 +23259,132 @@
   ]
  },
  {
+  "id": "ct:natural-deduction",
+  "title": "Natural deduction",
+  "aliases": [
+   "natural deduction system",
+   "Fitch-style proof",
+   "Gentzen-style natural deduction",
+   "ND"
+  ],
+  "type": "Method",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/natural-deduction.md",
+  "created": "2026-12-02",
+  "summary": "A family of proof systems for formal logic in which a conclusion is derived from premises and temporary assumptions, using a pair of introduction and elimination rules for each connective and subproofs whose assumptions are later discharged, rather than from a fixed list of axioms.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:formal-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:truth-table"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:truth-tree"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:quantifier-rules"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:modus-ponens"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:modus-tollens"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:disjunctive-syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:logical-consequence"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:soundness"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:prior-analytics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:stoic-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:reductio-ad-absurdum"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:gerhard-gentzen",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:stanislaw-jaskowski",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:influencedBy",
+    "object": "ct:jan-lukasiewicz",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:axiomatic-system",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:truth-table",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:formal-logic",
+    "source": "s2",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/entries/natural-deduction/",
+   "https://iep.utm.edu/natural-deduction/",
+   "https://forallx.openlogicproject.org/forallxyyc.html",
+   "https://logic.amu.edu.pl/images/f/fb/Pelletierhistory.pdf"
+  ]
+ },
+ {
   "id": "ct:natural-frequencies",
   "title": "Natural frequency format",
   "aliases": [

@@ -21637,6 +21637,118 @@
    ]
   },
   {
+   "@id": "ct:natural-deduction",
+   "@type": "cto:Method",
+   "cto:contrastsWith": [
+    {
+     "@id": "ct:axiomatic-system"
+    },
+    {
+     "@id": "ct:truth-table"
+    }
+   ],
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/natural-deduction.md",
+   "cto:influencedBy": {
+    "@id": "ct:jan-lukasiewicz"
+   },
+   "cto:introducedBy": [
+    {
+     "@id": "ct:gerhard-gentzen"
+    },
+    {
+     "@id": "ct:stanislaw-jaskowski"
+    }
+   ],
+   "cto:level": "intermediate",
+   "cto:requires": [
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ],
+   "cto:studiedIn": {
+    "@id": "ct:formal-logic"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4"
+    }
+   ],
+   "rdfs:label": "Natural deduction",
+   "skos:altLabel": [
+    "Fitch-style proof",
+    "Gentzen-style natural deduction",
+    "ND",
+    "natural deduction system"
+   ],
+   "skos:broader": {
+    "@id": "ct:formal-logic"
+   },
+   "skos:definition": "A family of proof systems for formal logic in which a conclusion is derived from premises and temporary assumptions, using a pair of introduction and elimination rules for each connective and subproofs whose assumptions are later discharged, rather than from a fixed list of axioms.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Natural deduction",
+   "skos:related": [
+    {
+     "@id": "ct:disjunctive-syllogism"
+    },
+    {
+     "@id": "ct:logical-consequence"
+    },
+    {
+     "@id": "ct:modus-ponens"
+    },
+    {
+     "@id": "ct:modus-tollens"
+    },
+    {
+     "@id": "ct:predicate-logic"
+    },
+    {
+     "@id": "ct:prior-analytics"
+    },
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:quantifier-rules"
+    },
+    {
+     "@id": "ct:reductio-ad-absurdum"
+    },
+    {
+     "@id": "ct:soundness"
+    },
+    {
+     "@id": "ct:stoic-logic"
+    },
+    {
+     "@id": "ct:truth-table"
+    },
+    {
+     "@id": "ct:truth-tree"
+    }
+   ]
+  },
+  {
    "@id": "ct:natural-frequencies",
    "@type": "cto:Technique",
    "cto:appliedIn": {
@@ -58644,6 +58756,62 @@
    "dcterms:title": "The Bias That Divides Us: The Science and Politics of Myside Thinking",
    "schema:url": {
     "@id": "https://mitpressbookstore.mit.edu/book/9780262045759"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Hazen, rev. 2026)",
+   "dcterms:title": "Natural Deduction Systems in Logic",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/natural-deduction/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Internet Encyclopedia of Philosophy (Andrzej Indrzejczak, University of Łódź)",
+   "dcterms:title": "Natural Deduction",
+   "schema:url": {
+    "@id": "https://iep.utm.edu/natural-deduction/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "P. D. Magnus, T. Button, J. R. Loftis, R. Trueman, A. Thomas-Bolduc and R. Zach, Open Logic Project (CC BY 4.0)",
+   "dcterms:title": "forall x: Calgary. An Introduction to Formal Logic",
+   "schema:url": {
+    "@id": "https://forallx.openlogicproject.org/forallxyyc.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/natural-deduction/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Francis Jeffry Pelletier, hosted by the Department of Logic and Cognitive Science, Adam Mickiewicz University",
+   "dcterms:title": "A History of Natural Deduction and Elementary Logic Textbooks",
+   "schema:url": {
+    "@id": "https://logic.amu.edu.pl/images/f/fb/Pelletierhistory.pdf"
    }
   },
   {
