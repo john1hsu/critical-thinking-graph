@@ -14553,6 +14553,120 @@
   ]
  },
  {
+  "id": "ct:fallacy-of-particular-premises",
+  "title": "Fallacy of particular premises",
+  "aliases": [
+   "two particular premises",
+   "fallacy of two particular premises",
+   "particular premisses",
+   "fallacy of particular premisses"
+  ],
+  "type": "FormalFallacy",
+  "domain": "formal-fallacies",
+  "level": "introductory",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-fallacies/fallacy-of-particular-premises.md",
+  "created": "2026-12-03",
+  "summary": "The syllogistic fallacy of drawing a conclusion from two particular premises (I or O statements). Two \"some\" statements never distribute the terms a valid syllogism needs, so every categorical syllogism with two particular premises also commits an undistributed middle or an illicit major and is invalid.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:formal-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:rules-of-the-categorical-syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:exclusive-premises"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:undistributed-middle"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:illicit-major"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:existential-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:method-of-counterexample"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:venn-diagram-test"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:syllogism"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:categorical-syllogism"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:distribution-of-terms"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:invalidFormOf",
+    "object": "ct:categorical-syllogism",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedIn",
+    "object": "ct:prior-analytics",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:explainedBy",
+    "object": "ct:distribution-of-terms",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:exclusive-premises",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:existential-fallacy",
+    "source": "s4",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [
+   "Are both premises \"some\" statements, so that neither says anything about every member of a class?",
+   "Which premise is supposed to cover the whole of the middle term, and does either premise actually do that?",
+   "Could the \"some\" in the first premise and the \"some\" in the second premise be different members of the middle class?",
+   "Can you describe a case where both premises are true and the conclusion is false?",
+   "Is the arguer relying on an unstated universal claim, such as \"all badge holders are on the rota\", that should be stated and checked?"
+  ],
+  "source_urls": [
+   "https://classics.mit.edu/Aristotle/prior.1.i.html",
+   "https://etc.usf.edu/lit2go/189/deductive-logic/3917/part-3-chapter-11/",
+   "https://www3.nd.edu/~maritain/jmc/etext/logic-54.htm",
+   "https://philosophy.lander.edu/logic/existential_fall.html"
+  ]
+ },
+ {
   "id": "ct:false-consensus-effect",
   "title": "False consensus effect",
   "aliases": [

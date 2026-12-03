@@ -396,6 +396,17 @@ flowchart TD
   o2["With two different reviews in play, the argument has four terms, and nothing links the plugins to approval."] -. attacks .-> ra
 ```
 
+## Fallacy of particular premises (`ct:fallacy-of-particular-premises`)
+
+```mermaid
+flowchart TD
+  p1["Some contractors hold building access badges."] --> ra{{"invalid"}}
+  p2["Some badge holders are on the fire-warden rota."] --> ra{{"invalid"}}
+  ra --> c["Some contractors are on the fire-warden rota."]
+  o1["The contractors who hold badges and the badge holders on the rota may be entirely different people, so both premises can be true while no contractor is a fire warden."] -. attacks .-> ra
+  o2["Neither premise says anything about all badge holders, so the middle term never links the two groups."] -. attacks .-> ra
+```
+
 ## False dilemma (`ct:false-dilemma`)
 
 ```mermaid
