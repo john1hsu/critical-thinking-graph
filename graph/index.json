@@ -34835,6 +34835,103 @@
   ]
  },
  {
+  "id": "ct:syllogistic-mnemonic-verses",
+  "title": "Syllogistic mnemonic verses",
+  "aliases": [
+   "Barbara Celarent mnemonic",
+   "Barbara Celarent verses",
+   "syllogism mnemonics",
+   "mood names of the syllogism",
+   "Barbara Celarent Darii Ferio"
+  ],
+  "type": "Technique",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/syllogistic-mnemonic-verses.md",
+  "created": "2026-12-04",
+  "summary": "The medieval Latin verses (\"Barbara, Celarent, Darii, Ferio...\") whose nineteen code words name every useful valid mood of the categorical syllogism. Their vowels give the mood and their consonants encode how to reduce it to the first figure, so checking a syllogism against the list quickly exposes an invalid mood.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:categorical-syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:rules-of-the-categorical-syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:venn-diagram-test"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:prior-analytics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:fallacy-of-particular-premises"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:existential-import"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:categorical-syllogism"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "cto:detects",
+    "object": "ct:fallacy-of-particular-premises",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:detects",
+    "object": "ct:exclusive-premises",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:william-of-sherwood",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:introducedIn",
+    "object": "ct:introductiones-in-logicam",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:method-of-counterexample",
+    "source": "s4",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/archives/sum2026/entries/william-sherwood/",
+   "https://etc.usf.edu/lit2go/189/deductive-logic/3920/part-3-chapter-14/",
+   "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/inf1a/2023/mediaeval-syllogisms.pdf",
+   "https://staff.washington.edu/smcohen/433/Syllogistic.pdf"
+  ]
+ },
+ {
   "id": "ct:systematic-review",
   "title": "Systematic review",
   "aliases": [

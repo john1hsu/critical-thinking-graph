@@ -24976,6 +24976,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogism/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogism/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogism/s4> <https://schema.org/url> <https://modeltheory.org/papers/ssk/ssk2012syllogisms-meta-analysis.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Sara L. Uckelman, rev. 2024)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <http://purl.org/dc/terms/title> "William of Sherwood (Summer 2026 Edition)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> <https://schema.org/url> <https://plato.stanford.edu/archives/sum2026/entries/william-sherwood/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <http://purl.org/dc/terms/publisher> "George W. J. Stock, Lit2Go edition, Florida Center for Instructional Technology, University of South Florida" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <http://purl.org/dc/terms/title> "Deductive Logic (1888), Part III, Chapter XIV: Of the determination of the moods that are valid in the four figures" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> <https://schema.org/url> <https://etc.usf.edu/lit2go/189/deductive-logic/3920/part-3-chapter-14/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <http://purl.org/dc/terms/publisher> "School of Informatics, University of Edinburgh (2023)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <http://purl.org/dc/terms/title> "Mediaeval syllogisms (lecture slides, Informatics 1A)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> <https://schema.org/url> <https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/inf1a/2023/mediaeval-syllogisms.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <http://purl.org/dc/terms/publisher> "S. Marc Cohen, University of Washington (2007)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <http://purl.org/dc/terms/title> "Aristotle's Syllogistic (course handout, Philosophy 433)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> <https://schema.org/url> <https://staff.washington.edu/smcohen/433/Syllogistic.pdf> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/systematic-review/s1> <http://purl.org/dc/terms/date> "2026-11-09"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/systematic-review/s1> <http://purl.org/dc/terms/publisher> "Cochrane (2024)" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/systematic-review/s1> <http://purl.org/dc/terms/title> "Chapter I: Introduction (Cumpston, Flemyng, Thomas, Higgins, Deeks & Clarke), Cochrane Handbook for Systematic Reviews of Interventions, version 6.5" .
@@ -26534,6 +26558,40 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/syllogism> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/critical-thinking-graph/id/syllogism> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/validity> .
 <https://github.com/john1hsu/critical-thinking-graph/id/syllogism> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/cognitive-psychology> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://purl.org/dc/terms/created> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Technique> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2000/01/rdf-schema#label> "Syllogistic mnemonic verses" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#altLabel> "Barbara Celarent Darii Ferio" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#altLabel> "Barbara Celarent mnemonic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#altLabel> "Barbara Celarent verses" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#altLabel> "mood names of the syllogism" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#altLabel> "syllogism mnemonics" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-syllogism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#definition> "The medieval Latin verses (\"Barbara, Celarent, Darii, Ferio...\") whose nineteen code words name every useful valid mood of the categorical syllogism. Their vowels give the mood and their consonants encode how to reduce it to the first figure, so checking a syllogism against the list quickly exposes an invalid mood." .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#prefLabel> "Syllogistic mnemonic verses" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-proposition> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/existential-import> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/fallacy-of-particular-premises> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/prior-analytics> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/rules-of-the-categorical-syllogism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/syllogism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/venn-diagram-test> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/syllogistic-mnemonic-verses/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/method-of-counterexample> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#detects> <https://github.com/john1hsu/critical-thinking-graph/id/exclusive-premises> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#detects> <https://github.com/john1hsu/critical-thinking-graph/id/fallacy-of-particular-premises> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "formal-logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "normative" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/formal-logic/syllogistic-mnemonic-verses.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/william-of-sherwood> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedIn> <https://github.com/john1hsu/critical-thinking-graph/id/introductiones-in-logicam> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-proposition> .
+<https://github.com/john1hsu/critical-thinking-graph/id/syllogistic-mnemonic-verses> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-syllogism> .
 <https://github.com/john1hsu/critical-thinking-graph/id/systematic-review> <http://purl.org/dc/terms/created> "2026-11-09"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/systematic-review> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Method> .
 <https://github.com/john1hsu/critical-thinking-graph/id/systematic-review> <http://www.w3.org/2000/01/rdf-schema#label> "Systematic review" .
