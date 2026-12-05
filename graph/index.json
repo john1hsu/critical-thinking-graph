@@ -29773,6 +29773,101 @@
   ]
  },
  {
+  "id": "ct:reductio-ad-absurdum",
+  "title": "Reductio ad absurdum",
+  "aliases": [
+   "indirect proof",
+   "proof by contradiction",
+   "indirect derivation",
+   "reduction to the impossible",
+   "apagoge"
+  ],
+  "type": "ReasoningForm",
+  "domain": "formal-logic",
+  "level": "introductory",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/reductio-ad-absurdum.md",
+  "created": "2026-12-05",
+  "summary": "The valid pattern of refuting a supposition by showing that it, together with accepted premises, leads to a contradiction or other absurdity, and so concluding its denial; used positively, it proves a claim by refuting the claim's negation.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:deductive-reasoning"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:modus-tollens"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:natural-deduction"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:zeno-of-elea"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:socratic-method"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:method-of-counterexample"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:liar-paradox"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:principle-of-explosion"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:prior-analytics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:law-of-non-contradiction"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:instanceOf",
+    "object": "ct:modus-tollens",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:formalizedBy",
+    "object": "ct:natural-deduction",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:challengedBy",
+    "object": "ct:intuitionistic-logic",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedIn",
+    "object": "ct:prior-analytics",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://iep.utm.edu/reductio/",
+   "https://milnepublishing.geneseo.edu/concise-introduction-to-logic/chapter/8-reductio-ad-absurdum/",
+   "https://plato.stanford.edu/archives/win2017/entries/logic-intuitionistic/",
+   "https://plato.stanford.edu/ENTRIES/zeno-elea/"
+  ]
+ },
+ {
   "id": "ct:regression-to-the-mean",
   "title": "Regression to the mean",
   "aliases": [

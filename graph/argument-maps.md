@@ -734,6 +734,18 @@ flowchart TD
   o2["The original question was abandoned rather than answered; nothing in the discussion bears on the test failures."] -. attacks .-> ra
 ```
 
+## Reductio ad absurdum (`ct:reductio-ad-absurdum`)
+
+```mermaid
+flowchart TD
+  p1["Suppose, for the sake of argument, that last night's database upgrade caused this morning's outage."] --> ra{{"valid"}}
+  p2["The upgrade was applied only to the European cluster."] --> ra{{"valid"}}
+  p3["If the upgrade caused the outage, clusters that never received it would have stayed up."] --> ra{{"valid"}}
+  p4["The outage took down every region, including clusters that never received the upgrade."] --> ra{{"valid"}}
+  ra --> c["So the supposition leads to a contradiction, and the database upgrade did not cause the outage."]
+  o1["The contradiction shows only that the premises cannot all be true together; if the deployment log is wrong and the upgrade reached other regions, the second premise rather than the supposition should be rejected."] -. attacks .-> ra
+```
+
 ## Slippery slope (`ct:slippery-slope`)
 
 ```mermaid
