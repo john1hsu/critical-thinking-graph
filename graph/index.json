@@ -21498,6 +21498,105 @@
   ]
  },
  {
+  "id": "ct:logical-form",
+  "title": "Logical form",
+  "aliases": [
+   "form of an argument",
+   "argument form",
+   "formal structure"
+  ],
+  "type": "Concept",
+  "domain": "foundations",
+  "level": "introductory",
+  "evidenceStatus": "normative",
+  "file": "articles/foundations/logical-form.md",
+  "created": "2026-12-06",
+  "summary": "The abstract structure of a statement or argument, obtained by replacing its subject-specific content with schematic letters while keeping logical words such as \"if\", \"not\", \"all\" and \"some\" fixed; formal validity depends on this structure rather than on what the argument is about.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:formal-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:method-of-counterexample"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:logical-consequence"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:quantifier-scope"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:ambiguity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:denying-the-antecedent"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:argument"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:formal-logic",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:formalizedBy",
+    "object": "ct:predicate-logic",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:formalizedBy",
+    "object": "ct:propositional-logic",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:appliedIn",
+    "object": "ct:philosophy-of-language",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:grammatical-form",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/entries/logical-form/",
+   "https://plato.stanford.edu/entries/logical-truth/",
+   "https://forallx.openlogicproject.org/html/Ch2.html",
+   "https://cwi.pressbooks.pub/intrologic/?p=83"
+  ]
+ },
+ {
   "id": "ct:logical-necessity-instructions",
   "title": "Logical necessity instructions",
   "aliases": [

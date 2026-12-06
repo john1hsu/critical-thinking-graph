@@ -156,7 +156,7 @@ _Which written concepts have no introducedBy / introducedIn edge (who named it, 
 | `ct:formal-fallacy` | cto:Concept |
 | `ct:formal-modeling` | cto:Method |
 
-…and 59 more.
+…and 60 more.
 
 ## Orphan articles (gap)
 

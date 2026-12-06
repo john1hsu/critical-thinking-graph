@@ -19981,6 +19981,95 @@
    ]
   },
   {
+   "@id": "ct:logical-form",
+   "@type": "cto:Concept",
+   "cto:appliedIn": {
+    "@id": "ct:philosophy-of-language"
+   },
+   "cto:contrastsWith": {
+    "@id": "ct:grammatical-form"
+   },
+   "cto:domain": "foundations",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/foundations/logical-form.md",
+   "cto:formalizedBy": [
+    {
+     "@id": "ct:predicate-logic"
+    },
+    {
+     "@id": "ct:propositional-logic"
+    }
+   ],
+   "cto:level": "introductory",
+   "cto:requires": {
+    "@id": "ct:argument"
+   },
+   "cto:studiedIn": {
+    "@id": "ct:formal-logic"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s4"
+    }
+   ],
+   "rdfs:label": "Logical form",
+   "skos:altLabel": [
+    "argument form",
+    "form of an argument",
+    "formal structure"
+   ],
+   "skos:broader": {
+    "@id": "ct:logic"
+   },
+   "skos:definition": "The abstract structure of a statement or argument, obtained by replacing its subject-specific content with schematic letters while keeping logical words such as \"if\", \"not\", \"all\" and \"some\" fixed; formal validity depends on this structure rather than on what the argument is about.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/foundations"
+   },
+   "skos:prefLabel": "Logical form",
+   "skos:related": [
+    {
+     "@id": "ct:ambiguity"
+    },
+    {
+     "@id": "ct:categorical-proposition"
+    },
+    {
+     "@id": "ct:denying-the-antecedent"
+    },
+    {
+     "@id": "ct:formal-fallacy"
+    },
+    {
+     "@id": "ct:logical-consequence"
+    },
+    {
+     "@id": "ct:method-of-counterexample"
+    },
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:quantifier-scope"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ]
+  },
+  {
    "@id": "ct:logical-necessity-instructions",
    "@type": "cto:Technique",
    "cto:challengedBy": {
@@ -57906,6 +57995,62 @@
    "dcterms:title": "Tutorial One: Consistency and Validity",
    "schema:url": {
     "@id": "https://logic.philosophy.ox.ac.uk/tutorial1/tut1-01.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Paul Pietroski; substantive revision 2021)",
+   "dcterms:title": "Logical Form",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/logical-form/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Mario Gómez-Torrente; substantive revision 2026)",
+   "dcterms:title": "Logical Truth",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/entries/logical-truth/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Open Logic Project (Magnus, Button, Trueman & Zach)",
+   "dcterms:title": "forall x: Calgary, Chapter 2: The scope of logic",
+   "schema:url": {
+    "@id": "https://forallx.openlogicproject.org/html/Ch2.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/logical-form/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Pressbooks open textbook chapter (Bahram Assadian)",
+   "dcterms:title": "Formal Logic in Philosophy",
+   "schema:url": {
+    "@id": "https://cwi.pressbooks.pub/intrologic/?p=83"
    }
   },
   {
