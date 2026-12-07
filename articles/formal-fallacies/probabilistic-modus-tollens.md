@@ -12,7 +12,7 @@ summary: >-
 level: intermediate
 evidenceStatus: normative
 broader: [ct:formal-fallacy]
-related: [ct:modus-tollens, ct:inverse-fallacy, ct:null-hypothesis-significance-testing, ct:likelihood-ratio, ct:hypothesis-testing, ct:probabilistic-fallacy, ct:denying-the-antecedent, ct:jacob-cohen]
+related: [ct:modus-tollens, ct:law-of-likelihood, ct:inverse-fallacy, ct:null-hypothesis-significance-testing, ct:likelihood-ratio, ct:hypothesis-testing, ct:probabilistic-fallacy, ct:denying-the-antecedent, ct:jacob-cohen]
 requires: [ct:modus-tollens, ct:conditional-probability, ct:validity]
 relations:
   - {predicate: invalidFormOf, object: ct:modus-tollens, source: s1, confidence: high}

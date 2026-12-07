@@ -19118,6 +19118,91 @@
    ]
   },
   {
+   "@id": "ct:law-of-likelihood",
+   "@type": "cto:Principle",
+   "cto:contrastsWith": [
+    {
+     "@id": "ct:bayesian-reasoning"
+    },
+    {
+     "@id": "ct:falsifiability"
+    },
+    {
+     "@id": "ct:null-hypothesis-significance-testing"
+    }
+   ],
+   "cto:counteracts": {
+    "@id": "ct:probabilistic-modus-tollens"
+   },
+   "cto:domain": "probabilistic-reasoning",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/probabilistic-reasoning/law-of-likelihood.md",
+   "cto:level": "intermediate",
+   "cto:requires": {
+    "@id": "ct:conditional-probability"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s5"
+    }
+   ],
+   "rdfs:label": "Law of likelihood",
+   "skos:altLabel": [
+    "likelihood law",
+    "likelihoodist principle of evidential favouring"
+   ],
+   "skos:broader": {
+    "@id": "ct:statistical-reasoning"
+   },
+   "skos:definition": "The principle that an observation favours one hypothesis over a rival just when the hypothesis makes the observation more probable than the rival does, P(E | H1) > P(E | H2), with the ratio of the two probabilities measuring how strongly. Evidence on this view is always comparative.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/probabilistic-reasoning"
+   },
+   "skos:prefLabel": "Law of likelihood",
+   "skos:related": [
+    {
+     "@id": "ct:bayesian-reasoning"
+    },
+    {
+     "@id": "ct:conditional-probability"
+    },
+    {
+     "@id": "ct:evidence"
+    },
+    {
+     "@id": "ct:falsifiability"
+    },
+    {
+     "@id": "ct:karl-popper"
+    },
+    {
+     "@id": "ct:likelihood-ratio"
+    },
+    {
+     "@id": "ct:null-hypothesis-significance-testing"
+    },
+    {
+     "@id": "ct:probabilistic-modus-tollens"
+    }
+   ]
+  },
+  {
    "@id": "ct:law-of-small-numbers",
    "@type": "cto:CognitiveBias",
    "cto:challengedBy": {
@@ -26224,6 +26309,9 @@
     },
     {
      "@id": "ct:jacob-cohen"
+    },
+    {
+     "@id": "ct:law-of-likelihood"
     },
     {
      "@id": "ct:likelihood-ratio"
@@ -57351,6 +57439,76 @@
    "dcterms:title": "Lateral Reading on the Open Internet (citation record)",
    "schema:url": {
     "@id": "https://mediawell.ssrc.org/?p=510382"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Hawthorne, Spring 2023 archive)",
+   "dcterms:title": "Likelihood Ratios, Likelihoodism, and the Law of Likelihood (supplement to Inductive Logic)",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/archives/spr2023/entries/logic-inductive/sup-likelihood.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "The Quarterly Review of Biology 82(1), 3-8 (Sober, 2007), PhilArchive copy",
+   "dcterms:title": "What Is Wrong with Intelligent Design?",
+   "schema:url": {
+    "@id": "https://philarchive.org/archive/SOBWIW"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "International Journal for Philosophy of Religion 52(2), 65-80 (Sober, 2002), PhilPapers record",
+   "dcterms:title": "Intelligent design and probability reasoning",
+   "schema:url": {
+    "@id": "https://api.philpapers.org/rec/SOBIDA"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "preprint",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "arXiv preprint 0901.0463 (Zhang)",
+   "dcterms:title": "A Law of Likelihood for Composite Hypotheses",
+   "schema:url": {
+    "@id": "https://arxiv.org/pdf/0901.0463"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/law-of-likelihood/s5",
+   "@type": "cto:Source",
+   "cto:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Cambridge University Press (Sober, 2008)",
+   "dcterms:title": "Evidence and Evolution: The Logic Behind the Science (front matter and contents)",
+   "schema:url": {
+    "@id": "https://assets.cambridge.org/97805218/71884/frontmatter/9780521871884_frontmatter.pdf"
    }
   },
   {

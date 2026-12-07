@@ -20569,6 +20569,95 @@
   ]
  },
  {
+  "id": "ct:law-of-likelihood",
+  "title": "Law of likelihood",
+  "aliases": [
+   "likelihood law",
+   "likelihoodist principle of evidential favouring"
+  ],
+  "type": "Principle",
+  "domain": "probabilistic-reasoning",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/probabilistic-reasoning/law-of-likelihood.md",
+  "created": "2026-12-07",
+  "summary": "The principle that an observation favours one hypothesis over a rival just when the hypothesis makes the observation more probable than the rival does, P(E | H1) > P(E | H2), with the ratio of the two probabilities measuring how strongly. Evidence on this view is always comparative.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:statistical-reasoning"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:likelihood-ratio"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:bayesian-reasoning"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:probabilistic-modus-tollens"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:null-hypothesis-significance-testing"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:conditional-probability"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:falsifiability"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:evidence"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:karl-popper"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:conditional-probability"
+   },
+   {
+    "predicate": "cto:counteracts",
+    "object": "ct:probabilistic-modus-tollens",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:bayesian-reasoning",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:null-hypothesis-significance-testing",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:falsifiability",
+    "source": "s2",
+    "confidence": "medium"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/archives/spr2023/entries/logic-inductive/sup-likelihood.html",
+   "https://philarchive.org/archive/SOBWIW",
+   "https://api.philpapers.org/rec/SOBIDA",
+   "https://arxiv.org/pdf/0901.0463",
+   "https://assets.cambridge.org/97805218/71884/frontmatter/9780521871884_frontmatter.pdf"
+  ]
+ },
+ {
   "id": "ct:law-of-small-numbers",
   "title": "Law of small numbers",
   "aliases": [
@@ -28080,6 +28169,10 @@
    {
     "predicate": "skos:related",
     "object": "ct:modus-tollens"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:law-of-likelihood"
    },
    {
     "predicate": "skos:related",
