@@ -11848,6 +11848,41 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/principle-of-charity> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/n-l-wilson> .
 <https://github.com/john1hsu/critical-thinking-graph/id/principle-of-charity> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/critical-thinking-graph/id/principle-of-charity> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/argument> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://purl.org/dc/terms/created> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Principle> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2000/01/rdf-schema#label> "Principle of explosion" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#altLabel> "ECQ" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#altLabel> "ex contradictione quodlibet" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#altLabel> "ex falso quodlibet" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#altLabel> "explosion" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#altLabel> "from a contradiction anything follows" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/logical-consequence> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/validity> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#definition> "The principle of classical logic that from a contradiction, a statement together with its negation, any statement whatsoever validly follows; logics that reject it are called paraconsistent." .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#prefLabel> "Principle of explosion" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/dialetheism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/disjunctive-syllogism> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/law-of-non-contradiction> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/liar-paradox> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/logical-consistency> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/propositional-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/reductio-ad-absurdum> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#challengedBy> <https://github.com/john1hsu/critical-thinking-graph/id/paraconsistent-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#challengedBy> <https://github.com/john1hsu/critical-thinking-graph/id/relevance-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "formal-logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "normative" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/formal-logic/principle-of-explosion.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#formalizedBy> <https://github.com/john1hsu/critical-thinking-graph/id/natural-deduction> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/william-of-soissons> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/logical-consistency> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/validity> .
+<https://github.com/john1hsu/critical-thinking-graph/id/principle-of-explosion> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/propositional-logic> .
 <https://github.com/john1hsu/critical-thinking-graph/id/prior-analytics> <http://purl.org/dc/terms/created> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/prior-analytics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Work> .
 <https://github.com/john1hsu/critical-thinking-graph/id/prior-analytics> <http://www.w3.org/2000/01/rdf-schema#label> "Prior Analytics" .
@@ -22893,6 +22928,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-charity/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-charity/s5> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-charity/s5> <https://schema.org/url> <https://www.csus.edu/indiv/m/mayesgr/phl4/Because/StrawMan.htm> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Priest, Tanaka and Weber; substantive revision 2026)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <http://purl.org/dc/terms/title> "Paraconsistent Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/logic-paraconsistent/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <http://purl.org/dc/terms/publisher> "Internet Encyclopedia of Philosophy (Zach Weber)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <http://purl.org/dc/terms/title> "Paraconsistent Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2> <https://schema.org/url> <https://iep.utm.edu/para-log/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <http://purl.org/dc/terms/publisher> "Stanford Encyclopedia of Philosophy (Edwin Mares; substantive revision 2020)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <http://purl.org/dc/terms/title> "Relevance Logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/logic-relevance/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <http://purl.org/dc/terms/publisher> "P.D. Magnus and Tim Button, University of Cambridge, CC BY 4.0" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <http://purl.org/dc/terms/title> "forallx:Cambridge (2018 release), §§11, 26.7, 30" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4> <https://schema.org/url> <https://www.homepages.ucl.ac.uk/~uctytbu/forallxcam.pdf> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/prior-analytics/s1> <http://purl.org/dc/terms/date> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/prior-analytics/s1> <http://purl.org/dc/terms/publisher> "Aristotle, The Internet Classics Archive (MIT)" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/prior-analytics/s1> <http://purl.org/dc/terms/title> "Prior Analytics, Book I (trans. A. J. Jenkinson)" .

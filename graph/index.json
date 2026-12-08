@@ -27926,6 +27926,107 @@
   ]
  },
  {
+  "id": "ct:principle-of-explosion",
+  "title": "Principle of explosion",
+  "aliases": [
+   "ex contradictione quodlibet",
+   "ex falso quodlibet",
+   "ECQ",
+   "explosion",
+   "from a contradiction anything follows"
+  ],
+  "type": "Principle",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/principle-of-explosion.md",
+  "created": "2026-12-08",
+  "summary": "The principle of classical logic that from a contradiction, a statement together with its negation, any statement whatsoever validly follows; logics that reject it are called paraconsistent.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:logical-consequence"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:logical-consistency"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:disjunctive-syllogism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:reductio-ad-absurdum"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:liar-paradox"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:law-of-non-contradiction"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:dialetheism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:logical-consistency"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:william-of-soissons",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:formalizedBy",
+    "object": "ct:natural-deduction",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:challengedBy",
+    "object": "ct:paraconsistent-logic",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:challengedBy",
+    "object": "ct:relevance-logic",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:propositional-logic",
+    "source": "s4",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/ENTRIES/logic-paraconsistent/",
+   "https://iep.utm.edu/para-log/",
+   "https://plato.stanford.edu/ENTRIES/logic-relevance/",
+   "https://www.homepages.ucl.ac.uk/~uctytbu/forallxcam.pdf"
+  ]
+ },
+ {
   "id": "ct:prior-analytics",
   "title": "Prior Analytics",
   "aliases": [

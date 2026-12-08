@@ -26029,6 +26029,101 @@
    ]
   },
   {
+   "@id": "ct:principle-of-explosion",
+   "@type": "cto:Principle",
+   "cto:challengedBy": [
+    {
+     "@id": "ct:paraconsistent-logic"
+    },
+    {
+     "@id": "ct:relevance-logic"
+    }
+   ],
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/principle-of-explosion.md",
+   "cto:formalizedBy": {
+    "@id": "ct:natural-deduction"
+   },
+   "cto:introducedBy": {
+    "@id": "ct:william-of-soissons"
+   },
+   "cto:level": "intermediate",
+   "cto:requires": [
+    {
+     "@id": "ct:logical-consistency"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ],
+   "cto:studiedIn": {
+    "@id": "ct:propositional-logic"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4"
+    }
+   ],
+   "rdfs:label": "Principle of explosion",
+   "skos:altLabel": [
+    "ECQ",
+    "ex contradictione quodlibet",
+    "ex falso quodlibet",
+    "explosion",
+    "from a contradiction anything follows"
+   ],
+   "skos:broader": [
+    {
+     "@id": "ct:logical-consequence"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ],
+   "skos:definition": "The principle of classical logic that from a contradiction, a statement together with its negation, any statement whatsoever validly follows; logics that reject it are called paraconsistent.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Principle of explosion",
+   "skos:related": [
+    {
+     "@id": "ct:dialetheism"
+    },
+    {
+     "@id": "ct:disjunctive-syllogism"
+    },
+    {
+     "@id": "ct:law-of-non-contradiction"
+    },
+    {
+     "@id": "ct:liar-paradox"
+    },
+    {
+     "@id": "ct:logical-consistency"
+    },
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:reductio-ad-absurdum"
+    }
+   ]
+  },
+  {
    "@id": "ct:prior-analytics",
    "@type": "cto:Work",
    "cto:authoredBy": {
@@ -62983,6 +63078,62 @@
    "dcterms:title": "Violations of the Principle of Charity: The Straw Man Fallacy",
    "schema:url": {
     "@id": "https://www.csus.edu/indiv/m/mayesgr/phl4/Because/StrawMan.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Priest, Tanaka and Weber; substantive revision 2026)",
+   "dcterms:title": "Paraconsistent Logic",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/ENTRIES/logic-paraconsistent/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Internet Encyclopedia of Philosophy (Zach Weber)",
+   "dcterms:title": "Paraconsistent Logic",
+   "schema:url": {
+    "@id": "https://iep.utm.edu/para-log/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Edwin Mares; substantive revision 2020)",
+   "dcterms:title": "Relevance Logic",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/ENTRIES/logic-relevance/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/principle-of-explosion/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "P.D. Magnus and Tim Button, University of Cambridge, CC BY 4.0",
+   "dcterms:title": "forallx:Cambridge (2018 release), §§11, 26.7, 30",
+   "schema:url": {
+    "@id": "https://www.homepages.ucl.ac.uk/~uctytbu/forallxcam.pdf"
    }
   },
   {
