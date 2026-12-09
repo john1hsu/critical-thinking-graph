@@ -25316,6 +25316,30 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/take-the-best/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/take-the-best/s5> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "scholarly-encyclopedia" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/take-the-best/s5> <https://schema.org/url> <https://plato.stanford.edu/ENTRIES/bounded-rationality/> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <http://purl.org/dc/terms/publisher> "American Psychologist 34(7), 571-582 (Dawes, 1979), copy at Carnegie Mellon University" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <http://purl.org/dc/terms/title> "The robust beauty of improper linear models in decision making" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> <https://schema.org/url> <https://www.cmu.edu/dietrich/sds/docs/dawes/the-robust-beauty-of-improper-linear-models-in-decision-making.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <http://purl.org/dc/terms/publisher> "Malaysian Journal of Medical Sciences 19(4), 6-16 (Brighton & Gigerenzer, 2012), PubMed Central" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <http://purl.org/dc/terms/title> "Homo heuristicus: Less-is-more effects in adaptive cognition" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC3629675> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <http://purl.org/dc/terms/publisher> "Journal of Experimental Psychology - Learning, Memory, and Cognition (Bobadilla-Suarez & Love, 2017), author's copy at UCL Discovery" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <http://purl.org/dc/terms/title> "Fast or frugal, but not both: Decision heuristics under time pressure" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> <https://schema.org/url> <https://discovery-pp.ucl.ac.uk/10038268/1/2017-23585-001.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <http://purl.org/dc/terms/publisher> "Health Expectations 16(3), e73-e79 (Pieterse & de Vries, 2013), PubMed Central" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <http://purl.org/dc/terms/title> "On the suitability of fast and frugal heuristics for designing values clarification methods in patient decision aids: a critical analysis" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC5060669> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/technique-rebuttal/s1> <http://purl.org/dc/terms/date> "2026-11-16"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/technique-rebuttal/s1> <http://purl.org/dc/terms/publisher> "Nature Human Behaviour 3, 931–939 (Schmid & Betsch, 2019)" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/technique-rebuttal/s1> <http://purl.org/dc/terms/title> "Effective strategies for rebutting science denialism in public discussions" .
@@ -26913,6 +26937,39 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/take-the-best> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/fast-and-frugal-heuristics> .
 <https://github.com/john1hsu/critical-thinking-graph/id/take-the-best> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/judgment-and-decision-making> .
 <https://github.com/john1hsu/critical-thinking-graph/id/take-the-best> <https://github.com/john1hsu/critical-thinking-graph/ontology#supportedBy> <https://github.com/john1hsu/critical-thinking-graph/id/gigerenzer-brighton-2009-homo-heuristicus> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://purl.org/dc/terms/created> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Heuristic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2000/01/rdf-schema#label> "Tallying heuristic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "Dawes' rule" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "equal-weight rule" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "tallying" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "unit-weight model" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/fast-and-frugal-heuristics> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/heuristic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#definition> "A fast-and-frugal rule that skips estimating how much each cue matters: it counts (or adds with equal weights) the cues that favour each option and chooses the option with the higher total." .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/heuristics-and-dual-process> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#prefLabel> "Tallying heuristic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/bounded-rationality> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/ecological-rationality> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/overfitting> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/recognition-heuristic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/take-the-best> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/weighted-additive-rule> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/tallying-heuristic/s4> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/take-the-best> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#contrastsWith> <https://github.com/john1hsu/critical-thinking-graph/id/weighted-additive-rule> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "heuristics-and-dual-process" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#explainedBy> <https://github.com/john1hsu/critical-thinking-graph/id/ecological-rationality> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/heuristics-and-dual-process/tallying-heuristic.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/robyn-dawes> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedIn> <https://github.com/john1hsu/critical-thinking-graph/id/the-robust-beauty-of-improper-linear-models> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/fast-and-frugal-heuristics> .
+<https://github.com/john1hsu/critical-thinking-graph/id/tallying-heuristic> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/judgment-and-decision-making> .
 <https://github.com/john1hsu/critical-thinking-graph/id/technique-rebuttal> <http://purl.org/dc/terms/created> "2026-11-16"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/technique-rebuttal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Technique> .
 <https://github.com/john1hsu/critical-thinking-graph/id/technique-rebuttal> <http://www.w3.org/2000/01/rdf-schema#label> "Technique rebuttal" .

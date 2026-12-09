@@ -10,6 +10,7 @@ _Which written biases, heuristics or fallacies have nothing in the graph that co
 |---|---|
 | `ct:illicit-subcontrary` | cto:FormalFallacy |
 | `ct:simulation-heuristic` | cto:Heuristic |
+| `ct:tallying-heuristic` | cto:Heuristic |
 
 ## Most useful remedies
 
@@ -107,7 +108,7 @@ _Which empirical claims in the graph are disputed, and by what?_ — `queries/04
 | `ct:insensitivity-to-sample-size` | contested | `ct:sedlmeier-gigerenzer-1997-sample-size-intuitions-review` |
 | `ct:justified-true-belief` | contested | `ct:gettier-problem` |
 
-…and 109 more.
+…and 110 more.
 
 ## Formal fallacies not linked to the valid form they imitate (gap)
 

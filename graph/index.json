@@ -35495,6 +35495,104 @@
   ]
  },
  {
+  "id": "ct:tallying-heuristic",
+  "title": "Tallying heuristic",
+  "aliases": [
+   "tallying",
+   "equal-weight rule",
+   "unit-weight model",
+   "Dawes' rule"
+  ],
+  "type": "Heuristic",
+  "domain": "heuristics-and-dual-process",
+  "level": "intermediate",
+  "evidenceStatus": "mixed",
+  "file": "articles/heuristics-and-dual-process/tallying-heuristic.md",
+  "created": "2026-12-09",
+  "summary": "A fast-and-frugal rule that skips estimating how much each cue matters: it counts (or adds with equal weights) the cues that favour each option and chooses the option with the higher total.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:fast-and-frugal-heuristics"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "ct:heuristic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:take-the-best"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:weighted-additive-rule"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:overfitting"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:ecological-rationality"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:recognition-heuristic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:bounded-rationality"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:fast-and-frugal-heuristics"
+   },
+   {
+    "predicate": "cto:introducedIn",
+    "object": "ct:the-robust-beauty-of-improper-linear-models",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:robyn-dawes",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:take-the-best",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:weighted-additive-rule",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:explainedBy",
+    "object": "ct:ecological-rationality",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:studiedIn",
+    "object": "ct:judgment-and-decision-making",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://www.cmu.edu/dietrich/sds/docs/dawes/the-robust-beauty-of-improper-linear-models-in-decision-making.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3629675",
+   "https://discovery-pp.ucl.ac.uk/10038268/1/2017-23585-001.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5060669"
+  ]
+ },
+ {
   "id": "ct:technique-rebuttal",
   "title": "Technique rebuttal",
   "aliases": [
