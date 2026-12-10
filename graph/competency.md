@@ -8,7 +8,6 @@ _Which written biases, heuristics or fallacies have nothing in the graph that co
 
 | node | type |
 |---|---|
-| `ct:illicit-subcontrary` | cto:FormalFallacy |
 | `ct:simulation-heuristic` | cto:Heuristic |
 | `ct:tallying-heuristic` | cto:Heuristic |
 
@@ -49,7 +48,7 @@ _Which techniques, principles and dispositions counteract or detect the most fai
 | `ct:delphi-method` | 2 | Groupthink, bandwagon-effect |
 | `ct:dialectical-relevance` | 2 | Ignoratio elenchi, Red herring |
 
-…and 64 more.
+…and 65 more.
 
 ## Heuristic -> bias -> remedy chains
 

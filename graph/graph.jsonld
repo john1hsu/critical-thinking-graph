@@ -16045,6 +16045,80 @@
    ]
   },
   {
+   "@id": "ct:hexagon-of-opposition",
+   "@type": "cto:Framework",
+   "cto:appliedIn": {
+    "@id": "ct:modal-logic"
+   },
+   "cto:detects": {
+    "@id": "ct:illicit-subcontrary"
+   },
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/hexagon-of-opposition.md",
+   "cto:introducedBy": {
+    "@id": "ct:robert-blanche"
+   },
+   "cto:level": "intermediate",
+   "cto:requires": [
+    {
+     "@id": "ct:categorical-proposition"
+    },
+    {
+     "@id": "ct:square-of-opposition"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3"
+    }
+   ],
+   "rdfs:label": "Hexagon of opposition",
+   "skos:altLabel": [
+    "Blanché's hexagon",
+    "hexagon of Blanché",
+    "logical hexagon"
+   ],
+   "skos:broader": {
+    "@id": "ct:formal-logic"
+   },
+   "skos:definition": "An extension of the square of opposition, associated with Robert Blanché, that adds two corners: U (\"all or none\", the disjunction of A and E) and Y (\"some but not all\", the conjunction of I and O). It gives the strict, everyday sense of \"some\" its own place and shows that the subcontraries I and O can be true together.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Hexagon of opposition",
+   "skos:related": [
+    {
+     "@id": "ct:categorical-proposition"
+    },
+    {
+     "@id": "ct:conversational-implicature"
+    },
+    {
+     "@id": "ct:existential-import"
+    },
+    {
+     "@id": "ct:illicit-subcontrary"
+    },
+    {
+     "@id": "ct:rules-of-immediate-inference"
+    },
+    {
+     "@id": "ct:square-of-opposition"
+    }
+   ]
+  },
+  {
    "@id": "ct:hierarchy-of-evidence",
    "@type": "cto:Framework",
    "cto:appliedIn": {
@@ -55187,6 +55261,48 @@
    "dcterms:title": "Daniel Kahneman, Prize Lecture: Maps of Bounded Rationality (8 December 2002)",
    "schema:url": {
     "@id": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/?related=1"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Logical Investigations, Institute of Philosophy, Russian Academy of Sciences (Béziau)",
+   "dcterms:title": "New Light on the Square of Oppositions and Its Nameless Corner",
+   "schema:url": {
+    "@id": "https://iphras.ru/uplfile/root/logic/log10/Li_10_Beziau.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Pieter A. M. Seuren, Max Planck Institute for Psycholinguistics (author's copy, University of Groningen)",
+   "dcterms:title": "Universe restriction in the logic of language",
+   "schema:url": {
+    "@id": "https://www.let.rug.nl/hoeksema/seuren.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Argumentos: Revista de Filosofia, Universidade Federal do Ceará (Béziau, 2013)",
+   "dcterms:title": "The metalogical hexagon of opposition",
+   "schema:url": {
+    "@id": "https://repositorio.ufc.br/bitstream/riufc/23785/1/2013_art_jybeziau.pdf"
    }
   },
   {

@@ -7440,6 +7440,34 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/heuristics-and-biases-program> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/cognitive-bias> .
 <https://github.com/john1hsu/critical-thinking-graph/id/heuristics-and-biases-program> <https://github.com/john1hsu/critical-thinking-graph/ontology#studiedIn> <https://github.com/john1hsu/critical-thinking-graph/id/judgment-and-decision-making> .
 <https://github.com/john1hsu/critical-thinking-graph/id/heuristics-and-biases-program> <https://github.com/john1hsu/critical-thinking-graph/ontology#supportedBy> <https://github.com/john1hsu/critical-thinking-graph/id/many-labs-1-replication-project> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://purl.org/dc/terms/created> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Framework> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2000/01/rdf-schema#label> "Hexagon of opposition" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#altLabel> "Blanché's hexagon" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#altLabel> "hexagon of Blanché" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#altLabel> "logical hexagon" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/critical-thinking-graph/id/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#definition> "An extension of the square of opposition, associated with Robert Blanché, that adds two corners: U (\"all or none\", the disjunction of A and E) and Y (\"some but not all\", the conjunction of I and O). It gives the strict, everyday sense of \"some\" its own place and shows that the subcontraries I and O can be true together." .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hexagon of opposition" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-proposition> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/conversational-implicature> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/existential-import> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/illicit-subcontrary> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/rules-of-immediate-inference> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/critical-thinking-graph/id/square-of-opposition> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#appliedIn> <https://github.com/john1hsu/critical-thinking-graph/id/modal-logic> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#detects> <https://github.com/john1hsu/critical-thinking-graph/id/illicit-subcontrary> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#domain> "formal-logic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#evidenceStatus> "normative" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#file> "articles/formal-logic/hexagon-of-opposition.md" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#introducedBy> <https://github.com/john1hsu/critical-thinking-graph/id/robert-blanche> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/categorical-proposition> .
+<https://github.com/john1hsu/critical-thinking-graph/id/hexagon-of-opposition> <https://github.com/john1hsu/critical-thinking-graph/ontology#requires> <https://github.com/john1hsu/critical-thinking-graph/id/square-of-opposition> .
 <https://github.com/john1hsu/critical-thinking-graph/id/hierarchy-of-evidence> <http://purl.org/dc/terms/created> "2026-11-12"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/hierarchy-of-evidence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Framework> .
 <https://github.com/john1hsu/critical-thinking-graph/id/hierarchy-of-evidence> <http://www.w3.org/2000/01/rdf-schema#label> "Hierarchy of evidence" .
@@ -19508,6 +19536,24 @@
 <https://github.com/john1hsu/critical-thinking-graph/id/source/heuristics-and-biases-program/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/heuristics-and-biases-program/s6> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "institutional" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/heuristics-and-biases-program/s6> <https://schema.org/url> <https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/?related=1> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <http://purl.org/dc/terms/publisher> "Logical Investigations, Institute of Philosophy, Russian Academy of Sciences (Béziau)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <http://purl.org/dc/terms/title> "New Light on the Square of Oppositions and Its Nameless Corner" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s1> <https://schema.org/url> <https://iphras.ru/uplfile/root/logic/log10/Li_10_Beziau.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <http://purl.org/dc/terms/publisher> "Pieter A. M. Seuren, Max Planck Institute for Psycholinguistics (author's copy, University of Groningen)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <http://purl.org/dc/terms/title> "Universe restriction in the logic of language" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s2> <https://schema.org/url> <https://www.let.rug.nl/hoeksema/seuren.pdf> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <http://purl.org/dc/terms/publisher> "Argumentos: Revista de Filosofia, Universidade Federal do Ceará (Béziau, 2013)" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <http://purl.org/dc/terms/title> "The metalogical hexagon of opposition" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/critical-thinking-graph/ontology#Source> .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <https://github.com/john1hsu/critical-thinking-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/critical-thinking-graph/id/source/hexagon-of-opposition/s3> <https://schema.org/url> <https://repositorio.ufc.br/bitstream/riufc/23785/1/2013_art_jybeziau.pdf> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/hierarchy-of-evidence/s1> <http://purl.org/dc/terms/date> "2026-11-12"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/hierarchy-of-evidence/s1> <http://purl.org/dc/terms/publisher> "Evidence-Based Medicine 21(4), 125-127 (Murad, Asi, Alsawas & Alahdab, 2016), PubMed Central" .
 <https://github.com/john1hsu/critical-thinking-graph/id/source/hierarchy-of-evidence/s1> <http://purl.org/dc/terms/title> "New evidence pyramid" .

@@ -17297,6 +17297,84 @@
   ]
  },
  {
+  "id": "ct:hexagon-of-opposition",
+  "title": "Hexagon of opposition",
+  "aliases": [
+   "logical hexagon",
+   "Blanché's hexagon",
+   "hexagon of Blanché"
+  ],
+  "type": "Framework",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/hexagon-of-opposition.md",
+  "created": "2026-12-10",
+  "summary": "An extension of the square of opposition, associated with Robert Blanché, that adds two corners: U (\"all or none\", the disjunction of A and E) and Y (\"some but not all\", the conjunction of I and O). It gives the strict, everyday sense of \"some\" its own place and shows that the subcontraries I and O can be true together.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:formal-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:square-of-opposition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:illicit-subcontrary"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:conversational-implicature"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:existential-import"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:rules-of-immediate-inference"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:square-of-opposition"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:categorical-proposition"
+   },
+   {
+    "predicate": "cto:detects",
+    "object": "ct:illicit-subcontrary",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:robert-blanche",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:appliedIn",
+    "object": "ct:modal-logic",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://iphras.ru/uplfile/root/logic/log10/Li_10_Beziau.pdf",
+   "https://www.let.rug.nl/hoeksema/seuren.pdf",
+   "https://repositorio.ufc.br/bitstream/riufc/23785/1/2013_art_jybeziau.pdf"
+  ]
+ },
+ {
   "id": "ct:hierarchy-of-evidence",
   "title": "Hierarchy of evidence",
   "aliases": [
