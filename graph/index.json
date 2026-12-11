@@ -23031,6 +23031,103 @@
   ]
  },
  {
+  "id": "ct:modal-logic",
+  "title": "Modal logic",
+  "aliases": [
+   "logic of necessity and possibility",
+   "normal modal logic",
+   "alethic modal logic"
+  ],
+  "type": "Field",
+  "domain": "formal-logic",
+  "level": "intermediate",
+  "evidenceStatus": "normative",
+  "file": "articles/formal-logic/modal-logic.md",
+  "created": "2026-12-11",
+  "summary": "The branch of formal logic that studies valid reasoning with \"necessarily\" and \"possibly\" (written as box and diamond operators), and by extension with related notions such as obligation, knowledge, belief and time, by adding modal operators and axioms such as K, T, 4 and 5 to classical logic.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "ct:formal-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:possible-worlds-semantics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:modal-scope-fallacy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:de-re-de-dicto-distinction"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:hexagon-of-opposition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:predicate-logic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:saul-kripke"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:material-conditional"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:propositional-logic"
+   },
+   {
+    "predicate": "cto:requires",
+    "object": "ct:validity"
+   },
+   {
+    "predicate": "cto:introducedBy",
+    "object": "ct:clarence-irving-lewis",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:influencedBy",
+    "object": "ct:aristotle",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cto:contrastsWith",
+    "object": "ct:material-conditional",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cto:appliedIn",
+    "object": "ct:computer-science",
+    "source": "s3",
+    "confidence": "high"
+   }
+  ],
+  "criticalQuestions": [],
+  "source_urls": [
+   "https://plato.stanford.edu/archives/spr2022/entries/logic-modal/",
+   "https://plato.stanford.edu/archives/sum2017/entries/logic-modal-origins/",
+   "https://iep.utm.edu/modal-lo/",
+   "https://bd.openlogicproject.org"
+  ]
+ },
+ {
   "id": "ct:modal-scope-fallacy",
   "title": "Modal scope fallacy",
   "aliases": [

@@ -21409,6 +21409,95 @@
    ]
   },
   {
+   "@id": "ct:modal-logic",
+   "@type": "cto:Field",
+   "cto:appliedIn": {
+    "@id": "ct:computer-science"
+   },
+   "cto:contrastsWith": {
+    "@id": "ct:material-conditional"
+   },
+   "cto:domain": "formal-logic",
+   "cto:evidenceStatus": "normative",
+   "cto:file": "articles/formal-logic/modal-logic.md",
+   "cto:influencedBy": {
+    "@id": "ct:aristotle"
+   },
+   "cto:introducedBy": {
+    "@id": "ct:clarence-irving-lewis"
+   },
+   "cto:level": "intermediate",
+   "cto:requires": [
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s4"
+    }
+   ],
+   "rdfs:label": "Modal logic",
+   "skos:altLabel": [
+    "alethic modal logic",
+    "logic of necessity and possibility",
+    "normal modal logic"
+   ],
+   "skos:broader": {
+    "@id": "ct:formal-logic"
+   },
+   "skos:definition": "The branch of formal logic that studies valid reasoning with \"necessarily\" and \"possibly\" (written as box and diamond operators), and by extension with related notions such as obligation, knowledge, belief and time, by adding modal operators and axioms such as K, T, 4 and 5 to classical logic.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/critical-thinking-graph/id/scheme/formal-logic"
+   },
+   "skos:prefLabel": "Modal logic",
+   "skos:related": [
+    {
+     "@id": "ct:de-re-de-dicto-distinction"
+    },
+    {
+     "@id": "ct:hexagon-of-opposition"
+    },
+    {
+     "@id": "ct:material-conditional"
+    },
+    {
+     "@id": "ct:modal-scope-fallacy"
+    },
+    {
+     "@id": "ct:possible-worlds-semantics"
+    },
+    {
+     "@id": "ct:predicate-logic"
+    },
+    {
+     "@id": "ct:propositional-logic"
+    },
+    {
+     "@id": "ct:saul-kripke"
+    },
+    {
+     "@id": "ct:validity"
+    }
+   ]
+  },
+  {
    "@id": "ct:modal-scope-fallacy",
    "@type": "cto:FormalFallacy",
    "cto:domain": "formal-fallacies",
@@ -59447,6 +59536,62 @@
    "dcterms:title": "Darrell Huff and Fifty Years of How to Lie with Statistics",
    "schema:url": {
     "@id": "https://repository.upenn.edu/handle/20.500.14332/47737"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s1",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (James Garson)",
+   "dcterms:title": "Modal Logic, Spring 2022 edition",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/archives/spr2022/entries/logic-modal/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s2",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Stanford Encyclopedia of Philosophy (Roberta Ballarin)",
+   "dcterms:title": "Modern Origins of Modal Logic, Summer 2017 edition",
+   "schema:url": {
+    "@id": "https://plato.stanford.edu/archives/sum2017/entries/logic-modal-origins/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s3",
+   "@type": "cto:Source",
+   "cto:sourceType": "scholarly-encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Internet Encyclopedia of Philosophy",
+   "dcterms:title": "Modal Logic: A Contemporary View",
+   "schema:url": {
+    "@id": "https://iep.utm.edu/modal-lo/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/critical-thinking-graph/id/source/modal-logic/s4",
+   "@type": "cto:Source",
+   "cto:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Open Logic Project (Richard Zach)",
+   "dcterms:title": "Boxes and Diamonds: An Open Introduction to Modal Logic",
+   "schema:url": {
+    "@id": "https://bd.openlogicproject.org"
    }
   },
   {
